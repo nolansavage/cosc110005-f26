@@ -138,6 +138,36 @@ def calculate_pizza():
 # --------------------------------- OUTPUT -------------------------------------- #
 
 
+# Creating the Calculate button
+calculate_button = tk.Button(
+    window,
+    text="Calculate",
+    command=calculate_pizza
+)
+calculate_button.grid(row=4, column=0, padx=10, pady=15)
+
+
+# Creating the Clear button
+clear_button = tk.Button(
+    window,
+    text="Clear"
+)
+clear_button.grid(row=4, column=1, padx=10, pady=15)
+
+
+
+# Creating the Exit button
+exit_button = tk.Button(
+    window,
+    text="Exit",
+    command=window.destroy
+)
+exit_button.grid(row=5, column=0, columnspan=2, pady=5)
+
+
+# Keep the application window running
+window.mainloop()
+
 
 # ------------------------------------------------------------------------------- #
 
