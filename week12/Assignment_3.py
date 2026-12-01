@@ -336,6 +336,35 @@ window.mainloop()
 # ------------------------------------ DESK CHECKS ------------------------------------------- #
 
 
+# Test 1:
+# Input: 14
+# Expected result: 10 slices, 15.39 square inches per slice.
+
+# Test 2:
+# Input: happy
+# Expected result: ERROR: Please enter a numeric diameter.
+
+# Test 3:
+# Input: 20
+# Expected result: 16 slices, 19.63 square inches per slice.
+
+# Test 4:
+# Input: 7.5
+# Expected result: 4 slices, 11.04 square inches per slice.
+
+# Test 5:
+# Input: 40
+# Expected result: ERROR: Diameter must be between 6 and 36 inches.
+
+# Test 6:
+# Input: 12
+# Expected result: 8 slices, 14.14 square inches per slice.
+
+# Test 7:
+# Input: 36
+# Expected result: 16 slices, 63.62 square inches per slice.
+
+# ------------------------------------------------------------------------------- #
 
 
 
