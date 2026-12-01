@@ -1,16 +1,16 @@
 # MAIN INFORMATION
 # Course: COSC 1100-05
-# Name: Assignment 3
+# Name: Assignment 3 - Pizza Cutting GUI Application
 # Author: Nolan Savage
 # Date: 2026-12-1
 # Group: (individual)
 
 
-# --------------------------------- THE PLAN ----------------------------------- #
+# --------------------------------- PROGRAM DEXCRIPTION----------------------------------- #
 
 
 
-# --------------------------------- MY PSEUDOCODE --------------------------------- #
+# --------------------------------- MY PSEUDOCODE ---------------------------------------- #
 
 
 
