@@ -27,6 +27,38 @@
 
 # --------------------------------- INPUT ------------------------------------------------- #
 
+# Importing the tkinter library
+import tkinter as tk
+import math
+# Create the main application window
+window = tk.Tk()
+
+# Setting the window title and size
+window.title("Pizza Cutting Calculator")
+window.geometry("400x250")
+
+
+# Creating a label for the pizza diameter
+diameter_label = tk.Label(window, text="Enter Pizza Diameter (inches):")
+diameter_label.grid(row=0, column=0, padx=10, pady=10)
+
+
+# Create an entry box for the pizza diameter
+diameter_entry = tk.Entry(window)
+diameter_entry.grid(row=0, column=1, padx=10, pady=10)
+
+
+# Create labels to display the calculation results
+slices_result_label = tk.Label(window, text="")
+slices_result_label.grid(row=1, column=0, columnspan=2, pady=5)
+
+area_result_label = tk.Label(window, text="")
+area_result_label.grid(row=2, column=0, columnspan=2, pady=5)
+
+
+# Create a label for displaying error messages
+error_message_label = tk.Label(window, text="")
+error_message_label.grid(row=3, column=0, columnspan=2, pady=5)
 
 
 
@@ -34,6 +66,71 @@
 
 
 # --------------------------------- PROCESS ----------------------------------------------- #
+
+
+# Function to calculate the pizza slices and area
+def calculate_pizza():
+
+    # Get the diameter entered by the user
+    diameter = diameter_entry.get()
+
+    # Check if the diameter is a number
+    try:
+        diameter = float(diameter)
+
+    except ValueError:
+        error_message_label.config(
+            text="ERROR: Please enter a numeric diameter."
+        )
+        slices_result_label.config(text="")
+        area_result_label.config(text="")
+        return
+
+    # Check if the diameter is between 6 and 36 inches
+    if diameter < 6 or diameter > 36:
+        error_message_label.config(
+            text="ERROR: Diameter must be between 6 and 36 inches."
+        )
+        slices_result_label.config(text="")
+        area_result_label.config(text="")
+        return
+
+    # Determine how many slices the pizza needs
+    if diameter < 8:
+        number_of_slices = 4
+
+    elif diameter < 12:
+        number_of_slices = 6
+
+    elif diameter < 14:
+        number_of_slices = 8
+
+    elif diameter < 16:
+        number_of_slices = 10
+
+    elif diameter < 20:
+        number_of_slices = 12
+
+    else:
+        number_of_slices = 16
+
+    # Calculate the radius and total pizza area
+    radius = diameter / 2
+    pizza_area = math.pi * radius ** 2
+
+    # Calculate the area of each slice
+    slice_area = pizza_area / number_of_slices
+
+    # Display the results
+    error_message_label.config(text="")
+
+    slices_result_label.config(
+        text=f'A {diameter}" pizza is cut into {number_of_slices} slices.'
+    )
+
+    area_result_label.config(
+        text=f'Each slice has an area of {slice_area:.2f}" squared.'
+    )
 
 
 # ------------------------------------------------------------------------------------- #
