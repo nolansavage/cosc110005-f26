@@ -17,6 +17,136 @@
 
 # --------------------------------- MY PSEUDOCODE ---------------------------------------- #
 
+# PROGRAM START
+
+#     INITIALIZE
+
+#         Importing the required Python libraries.
+
+#         Create the main application window.
+
+#         Set the window title, dimensions and appearance.
+
+#         Create the widgets needed for the application:
+#             - Label describing the pizza diameter.
+#             - Entry box is for the diameter.
+#             - Label for displaying the results.
+#             - Label is for displaying error messages.
+#             - Calculate button.
+#             - Clear button.
+#             - Exit button.
+
+#         Arranging all widgets using the grid geometry manager.
+
+#         Set the initial state of the application:
+#             - Entry box is empty.
+#             - Results labels are empty.
+#             - Error message is hidden or empty.
+
+#         Adding tooltips to provide helpful information about the widgets.
+
+#         Setting up keyboard accessibility:
+#             - Enter key activates the Calculate button.
+#             - Assign keyboard shortcuts to all three buttons.
+#             - Ensure the tab key moves through the controls in a
+#               logical order.
+
+#     INPUT
+
+#         When the user enters a pizza diameter and clicks Calculate:
+
+#             Retrieve the value entered in the diameter entry box.
+
+
+#     PROCESS
+
+#         Check whether the entered value is numeric.
+
+#         IF the entered value is not numeric THEN
+
+#             Display:
+#             "ERROR: Please enter a numeric diameter."
+
+#         ELSE
+
+#             Convert the entered value into a number.
+
+#             Check whether the diameter is between 6 and 36 inches.
+
+#             IF the diameter is outside this range THEN
+
+#                 Display:
+#                 "ERROR: Diameter must be between 6 and 36 inches."
+
+#             ELSE
+
+#                 Determine the number of pizza slices:
+
+#                     IF diameter is less than 8 THEN
+#                         Set number of slices to 4.
+
+#                     ELSE IF diameter is less than 12 THEN
+#                         Set number of slices to 6.
+
+#                     ELSE IF diameter is less than 14 THEN
+#                         Set number of slices to 8.
+
+#                     ELSE IF diameter is less than 16 THEN
+#                         Set number of slices to 10.
+
+#                     ELSE IF diameter is less than 20 THEN
+#                         Set number of slices to 12.
+
+#                     ELSE
+#                         Set number of slices to 16.
+
+#                 Calculate the radius by dividing the diameter by 2.
+
+#                 Calculate the total pizza area using:
+#                     Area = PI multiplied by radius squared.
+
+#                 Calculating the area of each slice by dividing
+#                 the total pizza area by the number of slices.
+
+#     OUTPUT
+
+#                 Display the number of slices in a results label.
+
+#                 Display the area of each slice in square inches,
+#                 rounded to 2 decimal places.
+
+#                 Clear any previous error message.
+
+#             END OF IF
+
+#         END OF IF
+
+#     CLEAR BUTTON
+
+#         When user clicks Clear:
+
+#             Delete the contents of the diameter entry box.
+
+#             Clear the results labels.
+
+#             Clear any displayed error messages.
+
+#             Return the application to its original state.
+
+#             Set the keyboard focus back to the diameter entry box.
+
+#     EXIT BUTTON
+
+
+#         When the user clicks Exit:
+
+#             Close the application window.
+
+#             End the program.
+
+
+# END OF PROGRAM
+
 
 
 
