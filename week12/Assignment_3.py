@@ -149,9 +149,12 @@ def clear_form():
 
 # ------------------------------------------------------------------------------------- #
 
-# --------------------------------- OUTPUT -------------------------------------- #
 
 # --------------------------------- OUTPUT -------------------------------------- #
+
+# Importing Hovertip to provide helpful descriptions
+from idlelib.tooltip import Hovertip
+
 
 # Creating the Calculate button
 calculate_button = tk.Button(
@@ -180,8 +183,20 @@ exit_button = tk.Button(
 exit_button.grid(row=5, column=0, columnspan=2, pady=5)
 
 
+# Adding helpful tooltips to the entry box and buttons
+Hovertip(diameter_entry, "Enter a pizza diameter between 6 and 36 inches.")
+Hovertip(calculate_button, "Calculate the pizza slices and area.")
+Hovertip(clear_button, "Clear the form and start a new calculation.")
+Hovertip(exit_button, "Close the pizza calculator.")
+
+
 # Allow the Enter key to activate the Calculate button
 window.bind("<Return>", lambda event: calculate_button.invoke())
+
+# Allow keyboard shortcuts for all three buttons
+window.bind("<Alt-c>", lambda event: calculate_button.invoke())
+window.bind("<Alt-l>", lambda event: clear_button.invoke())
+window.bind("<Alt-x>", lambda event: exit_button.invoke())
 
 
 # Keep the application window running
@@ -189,7 +204,3 @@ window.mainloop()
 
 
 # ------------------------------------------------------------------------------- #
-
-
-# ------------------------------------------------------------------------------- #
-
