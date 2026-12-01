@@ -133,10 +133,25 @@ def calculate_pizza():
     )
 
 
+# Function to clear the form
+def clear_form():
+
+    # Remove anything entered in the diameter box
+    diameter_entry.delete(0, tk.END)
+
+    # Clear the result and error messages
+    slices_result_label.config(text="")
+    area_result_label.config(text="")
+    error_message_label.config(text="")
+
+    # Put the cursor back in the diameter entry box
+    diameter_entry.focus()
+
 # ------------------------------------------------------------------------------------- #
 
 # --------------------------------- OUTPUT -------------------------------------- #
 
+# --------------------------------- OUTPUT -------------------------------------- #
 
 # Creating the Calculate button
 calculate_button = tk.Button(
@@ -150,10 +165,10 @@ calculate_button.grid(row=4, column=0, padx=10, pady=15)
 # Creating the Clear button
 clear_button = tk.Button(
     window,
-    text="Clear"
+    text="Clear",
+    command=clear_form
 )
 clear_button.grid(row=4, column=1, padx=10, pady=15)
-
 
 
 # Creating the Exit button
@@ -165,8 +180,15 @@ exit_button = tk.Button(
 exit_button.grid(row=5, column=0, columnspan=2, pady=5)
 
 
+# Allow the Enter key to activate the Calculate button
+window.bind("<Return>", lambda event: calculate_button.invoke())
+
+
 # Keep the application window running
 window.mainloop()
+
+
+# ------------------------------------------------------------------------------- #
 
 
 # ------------------------------------------------------------------------------- #
