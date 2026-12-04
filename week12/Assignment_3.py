@@ -173,14 +173,15 @@ diameter_label = tk.Label(window, text="Enter Pizza Diameter (inches):")
 diameter_label.grid(row=0, column=0, padx=10, pady=10)
 
 
-# Create an entry box for the pizza diameter
+# Creating an entry box for the pizza diameter
 diameter_entry = tk.Entry(window)
 diameter_entry.grid(row=0, column=1, padx=10, pady=10)
 
 
-# Create labels to display the calculation results
+# Creating labels to display the calculation results
 slices_result_label = tk.Label(window, text="")
 slices_result_label.grid(row=1, column=0, columnspan=2, pady=5)
+
 
 area_result_label = tk.Label(window, text="")
 area_result_label.grid(row=2, column=0, columnspan=2, pady=5)
