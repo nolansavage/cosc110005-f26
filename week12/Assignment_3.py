@@ -165,7 +165,7 @@ window = tk.Tk()
 
 # Setting the window title and size
 window.title("Pizza Cutting Calculator")
-window.geometry("400x250")
+window.geometry("500x350")
 
 
 # Creating a label for the pizza diameter
@@ -320,7 +320,7 @@ Hovertip(clear_button, "Clear the form and start a new calculation.")
 Hovertip(exit_button, "Close the pizza calculator.")
 
 
-# Allow the Enter key to activate the Calculate button
+# Lets the user hit "Enter" to activate the Calculate button
 window.bind("<Return>", lambda event: calculate_button.invoke())
 
 # Allow keyboard shortcuts for all three buttons
